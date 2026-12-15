@@ -1,6 +1,6 @@
 # Sunrise Coffee Chain SQL Analytics Project
 
-An end-to-end SQL analytics project built on a star-schema data warehouse to analyse store-level financial performance, product mix, loyalty programme effectiveness, cost vulnerability, and strategic investment priorities across a UK coffee chain.
+A SQL analytics project using a relational PostgreSQL database designed to store the coffee chain’s sales and profitability datasets and support analysis of store-level financial performance, product mix, loyalty programme effectiveness, cost vulnerability, and strategic investment priorities across a UK coffee chain.
 
 ---
 
@@ -22,7 +22,7 @@ An end-to-end SQL analytics project built on a star-schema data warehouse to ana
 
 ## Project Overview
 
-This project models and analyses the operational and financial performance of Sunrise Coffee Chain a UK-based coffee chain with stores across 12 regions using a star schema, the standard data warehousing pattern that separates measurable facts from descriptive dimensions. The SQL file covers:
+This project models and analyses the operational and financial performance of Sunrise Coffee Chain, a UK-based coffee chain with stores across 12 regions. The relational PostgreSQL database uses a star schema to separate measurable facts from descriptive dimensions. The SQL file covers:
 
 - **Schema Design**: dimension and fact table creation with appropriate primary and foreign keys, plus performance indexes on every foreign-key column
 - **Staging Layer**: a full ETL staging pattern raw data lands in staging tables, passes through quality checks, and is promoted into production tables via clean `INSERT … SELECT` statements
@@ -35,7 +35,7 @@ The project is structured around a central business question: **Which stores, fo
 
 ## Database Schema
 
-The schema follows a **star schema** pattern with two fact tables and three shared dimension tables, covering daily transactional sales and monthly store-level profitability in a single, joined warehouse.
+The schema follows a **star schema** pattern with two fact tables and three shared dimension tables, covering daily transactional sales and monthly store-level profitability in one relational database.
 
 ### Dimension Tables
 
@@ -933,7 +933,7 @@ The full SQL for all 10 business questions is included in the [Analytical Questi
 ## Technologies Used
 
 - **SQL (PostgreSQL)**: schema design, staging ETL, data quality checks, and all analytical logic
-- **Star Schema**: data warehousing design pattern with two fact tables and three shared dimension tables
+- **Star Schema**: relational model with two fact tables and three shared dimension tables
 - **Staging Layer**: full ETL staging pattern using `CREATE TABLE … WITH NO DATA` and `INSERT … SELECT`
 - **Aggregate Functions**: `SUM`, `AVG`, `COUNT`, `ROUND` for KPI computation
 - **Common Table Expressions (CTEs)**: `WITH` clauses used throughout for readable, modular, multi-step analysis
@@ -978,4 +978,4 @@ sunrise-coffee-chain-sql-analytics/
 [![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/M1detheanalyst)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/M1detheanalyst)
 
-Built as a SQL data analytics project to demonstrate end-to-end data warehouse design, ETL staging, and retail business intelligence querying in a UK coffee chain context.
+Built to demonstrate relational database design, SQL-based data staging and validation, and analysis of coffee-chain sales and profitability.
